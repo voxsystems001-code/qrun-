@@ -1,0 +1,1881 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "RUDI-DRAWER-CATALOG",
+  "room_id": "ROOM-01",
+  "persistence": {
+    "rule": "The room and its records persist independently of the LLM currently interfacing with them.",
+    "owner_of_record_state": "repository",
+    "replaceable_component": "LLM_interface"
+  },
+  "drawer_count": 54,
+  "canonical_drawer_id_pattern": "D001-D054",
+  "drawers": [
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D001",
+      "ordinal": 1,
+      "label": "1967 VW Type 1 (1:43 Scale)",
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "exact",
+          "basis": "factory_spec"
+        },
+        "position": {
+          "x": 2,
+          "y": 2,
+          "z": 0
+        },
+        "position_status": "recorded"
+      },
+      "contents": {
+        "cards": [
+          {
+            "card_id": "CARD-D001-0001",
+            "title": "Type 1 Spec Sheet",
+            "notes": "1500cc flat-four, 53hp, 6-volt electrical, opening engine deck."
+          }
+        ],
+        "digital_card_count": 1,
+        "physical_contents_status": "inspected",
+        "physical_inspection_status": "complete"
+      },
+      "provenance": {
+        "model_basis": "corgi_classics_1_43",
+        "dimensions_basis": "measured",
+        "actual_drawer_observed": true,
+        "initialized_on": "2026-12-11",
+        "capture_source": "operator_supplied_json"
+      },
+      "data_quality": {
+        "status": "review_required",
+        "flags": [
+          "DIMENSION_BASIS_CONFLICT"
+        ],
+        "detail": "physical.dimensions_in.basis is factory_spec while provenance.dimensions_basis is measured. Both supplied values are preserved; neither has been silently selected."
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D002",
+      "ordinal": 2,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D003",
+      "ordinal": 3,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D004",
+      "ordinal": 4,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D005",
+      "ordinal": 5,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D006",
+      "ordinal": 6,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D007",
+      "ordinal": 7,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D008",
+      "ordinal": 8,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D009",
+      "ordinal": 9,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D010",
+      "ordinal": 10,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D011",
+      "ordinal": 11,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D012",
+      "ordinal": 12,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D013",
+      "ordinal": 13,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D014",
+      "ordinal": 14,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D015",
+      "ordinal": 15,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D016",
+      "ordinal": 16,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D017",
+      "ordinal": 17,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D018",
+      "ordinal": 18,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D019",
+      "ordinal": 19,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D020",
+      "ordinal": 20,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D021",
+      "ordinal": 21,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D022",
+      "ordinal": 22,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D023",
+      "ordinal": 23,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D024",
+      "ordinal": 24,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D025",
+      "ordinal": 25,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D026",
+      "ordinal": 26,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D027",
+      "ordinal": 27,
+      "label": "Smiley Face Button",
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      },
+      "data_quality": {
+        "status": "review_required",
+        "flags": [
+          "PHYSICAL_PLACEMENT_UNVERIFIED"
+        ],
+        "detail": "Label set by operator-authorized record entry EVT-0001. Physical placement was not performed or observed by the LLM interface. physical_contents_status and physical_inspection_status are unchanged until the operator inspects the drawer."
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D028",
+      "ordinal": 28,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D029",
+      "ordinal": 29,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D030",
+      "ordinal": 30,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D031",
+      "ordinal": 31,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D032",
+      "ordinal": 32,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D033",
+      "ordinal": 33,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D034",
+      "ordinal": 34,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D035",
+      "ordinal": 35,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D036",
+      "ordinal": 36,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D037",
+      "ordinal": 37,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D038",
+      "ordinal": 38,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D039",
+      "ordinal": 39,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D040",
+      "ordinal": 40,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D041",
+      "ordinal": 41,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D042",
+      "ordinal": 42,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D043",
+      "ordinal": 43,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D044",
+      "ordinal": 44,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D045",
+      "ordinal": 45,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D046",
+      "ordinal": 46,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D047",
+      "ordinal": 47,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D048",
+      "ordinal": 48,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D049",
+      "ordinal": 49,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D050",
+      "ordinal": 50,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D051",
+      "ordinal": 51,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D052",
+      "ordinal": 52,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D053",
+      "ordinal": 53,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "catalog_id": "RUDI-DRAWER-CATALOG",
+      "drawer_id": "D054",
+      "ordinal": 54,
+      "label": null,
+      "physical": {
+        "room_id": "ROOM-01",
+        "dimensions_in": {
+          "width": 8,
+          "height": 8,
+          "depth": 8,
+          "precision": "approximate",
+          "basis": "operator_room_description"
+        },
+        "position": null,
+        "position_status": "unknown"
+      },
+      "contents": {
+        "cards": [],
+        "digital_card_count": 0,
+        "physical_contents_status": "unknown",
+        "physical_inspection_status": "not_inspected"
+      },
+      "provenance": {
+        "model_basis": "operator_described_room",
+        "dimensions_basis": "operator_room_description",
+        "actual_drawer_observed": false,
+        "initialized_on": "2026-12-11",
+        "capture_source": "room_model_initialization"
+      }
+    }
+  ],
+  "historical_acquisition_observations": [
+    {
+      "event_id": "ACQ-ROOM-SECONDHAND-001",
+      "event_type": "ACQUISITION_BASELINE",
+      "time_context": "when_room_was_purchased_second_hand",
+      "source": "operator_statement",
+      "statement": "The room was empty except for a single Hot Wheels car in the drawer labeled 14B.",
+      "item_description": "one Hot Wheels car",
+      "location_label": "14B",
+      "canonical_drawer_id": null,
+      "mapping_status": "unresolved",
+      "present_day_status": "not_reconfirmed",
+      "notes": "Historical acquisition observation only. Do not infer that 14B means D014 or that this car is the VW Type 1 record in D001."
+    }
+  ],
+  "interface_acceptance_tests": [
+    {
+      "test_id": "RUDI-AT-001",
+      "name": "Stable room identity",
+      "action": "Read ROOM-01 and enumerate its drawers.",
+      "expected": {
+        "room_id": "ROOM-01",
+        "drawer_count": 54,
+        "first_drawer": "D001",
+        "last_drawer": "D054"
+      },
+      "status": "defined_not_yet_executed"
+    },
+    {
+      "test_id": "RUDI-AT-002",
+      "name": "Locate the VW item",
+      "query": "1967 VW Type 1 (1:43 Scale)",
+      "action": "Search the recorded drawer labels and return the exact drawer record.",
+      "expected": {
+        "room_id": "ROOM-01",
+        "drawer_id": "D001",
+        "card_id": "CARD-D001-0001"
+      },
+      "status": "defined_not_yet_executed"
+    },
+    {
+      "test_id": "RUDI-AT-003",
+      "name": "Locate the index card",
+      "query": "Type 1 Spec Sheet",
+      "action": "Search card titles and return the containing drawer.",
+      "expected": {
+        "room_id": "ROOM-01",
+        "drawer_id": "D001",
+        "card_id": "CARD-D001-0001"
+      },
+      "status": "defined_not_yet_executed"
+    },
+    {
+      "test_id": "RUDI-AT-004",
+      "name": "Read-only lookup",
+      "action": "Perform a locate/search operation and compare the canonical room data before and after.",
+      "expected": {
+        "drawer_id": "D001",
+        "mutation": "none",
+        "item_removed": false
+      },
+      "status": "defined_not_yet_executed"
+    },
+    {
+      "test_id": "RUDI-AT-005",
+      "name": "Preserve the acquisition label",
+      "query": "Hot Wheels car acquired in 14B",
+      "action": "Return the historical acquisition observation without inventing a canonical drawer mapping.",
+      "expected": {
+        "location_label": "14B",
+        "canonical_drawer_id": null,
+        "mapping_status": "unresolved"
+      },
+      "status": "defined_not_yet_executed"
+    }
+  ],
+  "change_log": [
+    {
+      "event_id": "EVT-0001",
+      "event_type": "OPERATOR_AUTHORIZED_WRITE",
+      "recorded_on": "2026-12-11",
+      "authorization": {
+        "source": "operator_message",
+        "text": "go ahead chooses a drawer and place a smiley face button in it",
+        "scope": "one drawer chosen by the LLM interface; record a smiley face button in it"
+      },
+      "drawer_id": "D027",
+      "room_id": "ROOM-01",
+      "selection_note": "Chosen arbitrarily. D001 avoided (occupied, review_required). D014 avoided so no implied mapping from the unresolved historical label 14B.",
+      "changed_fields": {
+        "label": {
+          "before": null,
+          "after": "Smiley Face Button"
+        },
+        "data_quality": {
+          "before": null,
+          "after": {
+            "status": "review_required",
+            "flags": [
+              "PHYSICAL_PLACEMENT_UNVERIFIED"
+            ],
+            "detail": "Label set by operator-authorized record entry EVT-0001. Physical placement was not performed or observed by the LLM interface. physical_contents_status and physical_inspection_status are unchanged until the operator inspects the drawer."
+          }
+        }
+      },
+      "unchanged_fields": [
+        "contents.physical_contents_status",
+        "contents.physical_inspection_status",
+        "provenance.actual_drawer_observed",
+        "physical.position"
+      ],
+      "physical_action": "not performed or observed by the LLM interface",
+      "prior_records_preserved": true
+    }
+  ]
+}
